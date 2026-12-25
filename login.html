@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>creating account</title>
+</head>
+<style>
+*{
+    margin:0;
+    padding: 0;
+}
+body{
+    background-color: blue;
+}
+#login{
+    background-color:white;
+    width: 50rem;
+    height: min-content;
+margin:23rem;
+}
+#head{
+    text-align: center;
+    border: 10px;
+    text-transform: capitalize;
+}
+ol{
+    padding: 10%;
+}
+#mailinput{
+    border-radius: 10%;
+}
+#passwordbar{
+    border-radius: 10%;
+}
+label{
+    font-size:20px;
+}
+</style>
+<body>
+<div id="login">
+<h1 id="head">enter your creaditials</h1>
+<ol>
+<label for="email">enter the mail:</label>
+<input type="text" id="mailinput" placeholder="enter the mail"><br><br>
+<label for="password" >password:</label>
+<input type="text" id="passwordbar" placeholder="password you want"><br><br>
+<button onclick="createnewaccount()" id="newaccountbutton">create new account</button>
+</ol>
+</div>
+<script>
+function createnewaccount(){
+    let r=document.getElementById('mailinput').value;
+    let e=document.getElementById('passwordbar').value;
+alert("your mail="+r+"is sucessfully registered");
+window.open("first.html");
+}
+</script>  
+</body>
+</html>

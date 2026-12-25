@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pricing</title>
+</head>
+<style>
+*{
+margin:0;
+padding:0;
+}
+.topbar{
+background-color:red;
+width:90rem;
+height:50px;
+margin-right:60rem;
+}
+ul{
+margin-right:30rem;
+}
+a{
+padding:2rem;
+margin-right:10rem;
+font-size:25px;
+text-decoration:none;
+text-align:right;
+border:10px;
+border-radius:10%;
+}
+body{
+background-color:pink;
+}
+#headplan{
+color:orange;
+text-align:center;
+border:10px;
+border-style:double;
+border-color:blue;
+background-color:yellow;
+width:10rem;
+height:auto;
+}
+#freething{
+background-color:white;
+width:50rem;
+height:max-content;
+}
+#freehead{
+text-align:center;
+text-transform:capitalize;
+}
+.registerfreebutton{
+padding:20px 5px;
+background-color:white;
+}
+.registerfreebutton:hover{
+background-color:yellow;
+}
+#paidone{
+
+background-color:white;
+width:50rem;
+height:max-content;
+}
+#paidhead{
+padding:20px 6px;
+border:10px;
+text-align:center;
+}
+.registerpaidbutton{
+padding:20px 10px;
+background-color:white;
+}
+.registerpaidbutton:hover{
+background-color:yellow;
+}
+#whole{
+text-align:center;
+}
+</style>
+<body>
+<nav class="topbar">
+<ul>
+<a href="index.html">home</a>
+<a href="info.html">info</a>
+<a href="contactus.html">contactus</a>
+<div id="whole">
+</ul><br>
+<h1 id="headplan">our plans are below</h1><br><br>
+<div id="freething">
+<h1 id="freehead">free pack</h1><br>
+<p>
+-the data of yours is not stored in the website<br>
+-you can see your activity by uploading in our website<br>
+-providing the info of basic guidance to you<br>
+-can improve you lifestyle be healthy and fit<br>
+<button onclick="openregisterwindow()" class="registerfreebutton">freeregister</button>
+</p>
+</div>
+<div id="paidone">
+<h1 id="paidhead">paid one</h1>
+<p>
+-for paid one you get may features<br>
+-the free of websites are common<br>
+-paid version consists of advance features where your data is send to your email<br>
+-you can monitor your health in a good and betterway
+</p>
+<button onclick="openregisterwindowpaid()" class="registerpaidbutton">paidregister</button>
+</div>
+</div>
+</nav>
+<script>
+function openregisterwindow()
+{
+window.open("login.html","_blank");
+}
+function openregisterwindowpaid()
+{
+    window.open("login.html","_blank");
+}
+</script>
+</body>
+</html>

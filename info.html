@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>info</title>
+<style>
+    *{
+    margin: 0;
+    padding: 0;
+    }
+body{
+    background-color: #F4C2C2;
+}
+header{
+    display: flex;
+    flex-direction: row-reverse;
+}
+    #head{
+        text-align: center;
+        text-transform: capitalize;
+        border: 0.6rem;
+        border-radius: 20%;
+        border-style: double;
+        width:38rem;
+        background-color: aqua;
+        border-color: blue;
+    }
+    .top{
+    max-width: max-content;
+    min-width: max-content;
+    margin-left: 85rem;
+    padding: 0.5rem;
+    background-color: #FFCBA4;
+    width:80rem;
+}
+.things{
+    padding:0.40rem;
+    color: grey;
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: capitalize;
+    border: 3px;
+    background-color: aqua;
+    padding-top: 25%;
+}
+a{
+    text-decoration: none;
+    margin-left: 2rem;
+}
+#image{
+    background-position-x: center ;
+    width: 60rem;
+    height:auto;
+margin-left:6rem ;
+}
+.infotag{
+    margin: 10rem;
+    width: 40rem;
+  height: max-content;
+  border: 5rem solid transparent;
+  border-radius: 15px;
+  background: linear-gradient(45deg, blue, yellow, red, green);
+  background-size: 400% 400%;
+  animation: borderGradient 5s infinite;
+  -webkit-background-clip: padding-box;
+  background-clip: padding-box;
+font-size: 1rem;
+}
+@keyframes border_color {
+    0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+#passage{
+    text-transform: capitalize;
+}
+#preloader{
+    background-color: #000 ;
+    background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/max_632/8a1f1813765711.56277edb36b94.gif);
+    background-repeat: no-repeat;
+background-size:100% 100%;
+background-attachment: fixed;
+    height:100vh;
+    width: 100%;
+    position:fixed;
+    z-index: 100;
+}
+#headloading{
+    margin: 30rem;
+    margin-right: 20rem;
+    text-align: center;
+}
+</style>
+</head>
+<body id="website">
+<div id="preloader">
+<h1 id="headloading">loading..</h1>
+</div>
+<nav class="top">
+<a href="first.html"><ul class="things" id="home">home</ul></a>
+<a href="contactus.html"><ul class="things" id="contactus">contactus</ul></a>
+</nav>
+<img src="https://w0.peakpx.com/wallpaper/430/543/HD-wallpaper-man-fitness-flat-design-barbell-moon-others.jpg" alt="pic" id="image">
+<h1 id="head">information of website is available here</h1>
+<section class="infotag">
+    <p id="passage">
+-the website is there with all the features which are required for good fitness and health<br>
+-the data you can upload in this website to monitor your fitness and activity<br>
+-if you go to search bar and type info it will go into the info side<br>
+-you can search for the sleep cycle,workout sheet,fitness management by typing in search bar<br>
+-for sleep cycle write sleep cycle<br>
+-for workout sheet write workout sheets.similarly for fitness manager write fitness management
+    </p>
+</section>
+<script>  
+var laoder=document.getElementById("preloader");
+window.addEventListener("load",function(){
+
+setTimeout(() => {
+    document.getElementById("preloader").style.display = "none";
+    document.getElementById("website").style.display = "block";
+},2000);
+}
+);
+</script>
+</body>
+</html>

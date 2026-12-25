@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contactus</title>
+</head>
+<style>
+body{
+    background-color: blue;
+}
+    div{
+        margin: 20rem;
+        border: 20px;
+    border-style:double;
+    background-color: chartreuse;
+    }
+p{
+    font-size: 20px;
+}
+#preloader{
+    background-color: #000 ;
+    background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/max_632/8a1f1813765711.56277edb36b94.gif);
+    background-repeat: no-repeat;
+background-size:100% 100%;
+background-attachment: fixed;
+    height:100vh;
+    width: 100%;
+    position:0px fixed;
+    z-index: -1000;
+}
+#headloading{
+    text-align: center;
+}
+</style>
+<body>
+<div id="preloader">
+<h1 id="headloading">loading..</h1>
+</div>
+<div>
+  <h1>for any quires you can contactus</h1>
+<p>the phone number is +91xxxxxxxxxx</p><br>
+<p>for any concern reading are website can also be shared</p>
+</div>
+</body>
+<script>
+var laoder=document.getElementById("preloader");
+window.addEventListener("load",function(){
+setTimeout(() => {
+    document.getElementById("preloader").style.display = "none";
+    document.getElementById("website").style.display = "block";
+  }, 2000);
+});
+</script>
+</html>

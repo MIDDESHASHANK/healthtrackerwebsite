@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+    header{
+        display: flex;
+        flex-direction: column;
+    }
+.topoptions{
+    display: flex;
+margin: 2rem;
+ background: linear-gradient(to right, #ff7e5f, #feb47b);
+}
+.item{
+    padding:0.40rem;
+    color: yellow;
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: capitalize;
+    color:yellow;
+}
+.item:hover{
+    color:red;
+}
+li{
+    list-style: none;
+    padding: 14px 14px;
+    margin-left: 10rem;
+    max-height: fit-content;
+    max-width: fit-content;
+}
+body{
+    background-color: #124c74;
+}
+.top{
+    max-width: max-content;
+    min-width: max-content;
+    margin-left: 12rem;
+    padding: 0.30rem;
+}
+a{
+    text-decoration: none;
+}
+#head{
+    text-align: center;
+    text-transform: capitalize;
+    text-decoration: underline;
+    border:0.6rem;
+    border-style: double;
+    width: max-content;
+    height:auto;
+    color: black;
+    border-color: aqua;
+    background-color: khaki;
+    text-decoration: none;
+}
+#image{
+    margin-left: 39%;
+    margin-top: 3%;
+    width:29%;
+    height:auto;
+}
+h1{
+    text-transform: capitalize;
+}
+#timesection{
+    padding:23px 43px;
+}
+#numberinput{
+    width:10rem;
+    height:auto;
+    border: 0.5rem;
+    border-radius:20%;
+    padding: 10px 20px;
+}
+.timesubmit{
+    border: 0.9rem;
+    background-color: white;
+margin-left: 23px;
+border-radius: 20%;
+}
+.timesubmit:hover{
+    background-color: greenyellow;
+    padding: 0.2rem;
+}
+.searchbar{
+    border:2rem;
+    border-radius: 20%;
+    background-color: white;
+}
+.searchbar:hover{
+    background-color: yellow;
+}
+#searchbutton{
+    padding: 8%;
+    margin:2px;
+}
+p{
+    font-size: 20px;
+    text-transform: capitalize;
+}
+label{
+    font-size: 19px;
+}
+#waterintake{
+margin:2rem;
+}
+#waterinput{
+    width:12rem;
+    padding: 0.89rem;
+}
+.watersubmit{
+    padding: 0.65rem;
+    border:10px;
+    border-radius: 10%;
+}
+.watersubmit:hover{
+background-color: lightskyblue;
+}
+#outputwater{
+    color:yellow;
+}
+* {
+    box-sizing: border-box; 
+ }
+ 
+ body {
+    background-color: #0077B5;
+    font-family: Arial, sans-serif; 
+    margin: 0; 
+    padding: 0; 
+ }
+ 
+ #head {
+    text-align: center;
+    border: 10px double pink;
+    width: 80%; 
+    max-width: 400px;
+    margin: 0 auto; 
+    background-color: rgb(5, 78, 107);
+    color: yellow;
+    text-transform: capitalize;
+ }
+ 
+ #pic1 {
+    max-width: 100%; 
+    height: auto; 
+ }
+ 
+ #enterbox {
+    padding: 2rem;
+ }
+ 
+ #drinkhead, #hu, #healthyhead, #workouthead {
+    text-align: center;
+    border: 1rem double;
+    width: 80%;
+    max-width: 300px;
+    margin: 0 auto; 
+ }
+ 
+ .portion, .calculatebmi, .submitresponce {
+    background-color: white;
+    color: black;
+    border: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+    border-radius: 2rem;
+    display: inline-block; 
+    text-align: center;
+ }
+ 
+ .portion:hover {
+    background-color: pink;
+ }
+ 
+ .calculatebmi:hover {
+    background-color: rgb(52, 223, 46);
+ }
+ 
+ p {
+    font-size: 2rem;
+ }
+ 
+ #workouts {
+    margin-top: 2rem;
+ }
+ 
+ #imagewalking {
+    width: 80%;
+    max-width: 200px; 
+    height: auto; 
+    padding-top: 2rem;
+ }
+ 
+ #yogapicture, #zumbaimage {
+    padding-left: 1rem;
+ }
+ 
+ .exersize {
+    animation-name: eximages;
+    animation-duration: 15s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    margin-right: 5rem;
+max-width: 20rem;
+max-height: 20rem;
+ }
+ 
+ @keyframes eximages {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(10rem);
+    }
+ }
+ 
+ #top {
+    background-color: rgba(2, 15, 16, 0.192);
+    border-radius: 10%;
+    color: #00E7FF;
+    height: 10rem;
+    text-align: center; 
+ }
+ 
+ #topview {
+    font-size: 1rem;
+    color: #00E7FF;
+ }
+ 
+ #logoimg, #websiteimage {
+    width: 10rem;
+    height: auto; 
+ }
+ 
+ #contact, #home, #infoclick {
+    padding: 2rem;
+    color: #00E7FF;
+ }
+ 
+ #loginbutton, #signin {
+    padding: 1rem;
+    width: 80%; 
+    max-width: 200px;
+    border: 1rem;
+    border-radius: 40%;
+    display: inline-block; 
+ }
+ 
+ @media (max-width: 768px) {
+    #head, #drinkhead, #hu, #healthyhead, #workouthead {
+        width: 90%; 
+        margin: 0 auto; 
+    }
+ 
+    p {
+        font-size: 1.5rem; 
+    }
+ 
+    #topview {
+        font-size: 0.8rem;
+        margin-left: 0; 
+    }
+ }
+#sleepinput{
+    padding: 10px 40px;
+}
+.sleepbutton{
+    background-color: white;
+    padding: 10px;
+    border: 20px;
+    border-radius: 30%;
+}
+.sleepbutton:hover{
+    background-color: rgb(210, 26, 146);
+    border-radius: 40%;
+}
+#haedsleepcycle{
+    font-size: 60px;
+    text-align: center;
+    border: 15px;
+    border-style:double;
+    width:15rem;
+    background-color: blanchedalmond;
+}
+#preloader{
+    background-color: #000 ;
+    background-image: url(https://mir-s3-cdn-cf.behance.net/project_modules/max_632/8a1f1813765711.56277edb36b94.gif);
+    background-repeat: no-repeat;
+background-size:100% 100%;
+background-attachment: fixed;
+    height:100vh;
+    width: 100%;
+    position:fixed;
+    z-index: 100;
+}
+#headloading{
+    margin: 30rem;
+    margin-right: 20rem;
+    text-align: center;
+}
+#sleeplabel{
+    font-style: italic;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 50px;
+}

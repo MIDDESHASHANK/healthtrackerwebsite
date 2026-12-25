@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Document</title>
+<style>
+body {
+    background-image: url(https://myoriginalwallpaper.com/cdn/shop/products/product-image-1679333108_700x700.jpg?v=1620954524);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+.topoptions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    background: linear-gradient(to right, #211512, #172c17);
+}
+
+.item {
+    padding: 0.5rem 1rem;
+    color: yellow;
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: capitalize;
+}
+
+.item:hover {
+    color: red;
+}
+
+a {
+    text-decoration: none;
+    margin: 0 1rem;
+}
+
+#image {
+    width: 8rem;
+    height: auto;
+    margin-right: 1rem;
+}
+
+#enterwebsite {
+    background-color: rgba(0, 0, 0, 0.6);
+    width: 90%;
+    max-width: 400px;
+    margin: 5rem auto;
+    padding: 1.5rem;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#innerheading {
+    font-size: 2rem;
+}
+
+p {
+    font-size: 1rem;
+    color: orange;
+}
+
+@media (max-width: 768px) {
+    .topoptions {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #image {
+        width: 6rem;
+        margin-bottom: 1rem;
+    }
+
+    a {
+        margin: 0.5rem 0;
+    }
+
+    #enterwebsite {
+        width: 90%;
+        margin: 3rem auto;
+    }
+
+    #innerheading {
+        font-size: 1.5rem;
+    }
+
+    p {
+        font-size: 0.9rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<nav id="topoptions">  
+    <ul class="topoptions">
+        <img src="https://cdn.glitch.global/a2e6ded6-8afe-4157-8cfc-fc865b0bd7d1/Screenshot%202025-03-14%20190936.jpg?v=1741959705978" alt="" id="image"> 
+        <a href="index.html"><li class="item">home</li></a>
+        <a href="contactus.html"><li class="item">contact us</li></a>
+        <a href="pricing.html"><li class="item">pricing</li></a>
+        <a href="login.html"><li class="item">login</li></a>
+    </ul>
+</nav>
+
+<div id="enterwebsite">
+    <h1 id="innerheading">Welcome to our website</h1>
+    <p>Click on login, fill in the details, and enter the website. Enjoy doing exercise!</p>
+</div>
+</body>
+</html>
